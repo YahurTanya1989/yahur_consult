@@ -4,59 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="c6ec67c7-d396-424f-b96c-c7523f05134a" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/yahur_consult.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/bak/cases.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/bak/contact.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/bak/index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/bak/layout.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/bak/services.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/consultant/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/consultant/asgi.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/consultant/settings.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/consultant/urls.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/consultant/wsgi.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/db.sqlite3" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/main/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/main/admin.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/main/apps.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/main/fields.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/main/migrations/0001_initial.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/main/migrations/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/main/models.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/main/static/main/css/custom.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/main/static/main/css/custom.css.map" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/main/static/main/custom.scss/_mixins.scss" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/main/static/main/custom.scss/_normalize.scss" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/main/static/main/custom.scss/custom.scss" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/main/static/main/forma/fizforma.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/main/static/main/forma/yrform.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/main/static/main/img/auto.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/main/static/main/img/avatar.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/main/static/main/img/gruz.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/main/static/main/img/image_task.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/main/static/main/img/imgprev.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/main/static/main/img/pattern_black.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/main/static/main/img/pattern_consult_left.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/main/static/main/img/pattern_consult_right.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/main/static/main/img/pattern_white.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/main/static/main/img/sclad.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/main/templates/main/cases.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/main/templates/main/casesthree.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/main/templates/main/casestwo.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/main/templates/main/index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/main/templates/main/organization_form.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/main/templates/main/physical_form.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/main/templates/main/services.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/main/tests.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/main/urls.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/main/views.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/consultant/manage.py" afterDir="false" />
+    <list default="true" id="c6ec67c7-d396-424f-b96c-c7523f05134a" name="Changes" comment="25/11/2025">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -66,8 +15,8 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="HTML File" />
         <option value="Python Script" />
+        <option value="HTML File" />
       </list>
     </option>
   </component>
@@ -85,21 +34,25 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/user/PycharmProjects/yahur_consult/consultant/main/static/main&quot;,
-    &quot;two.files.diff.last.used.file&quot;: &quot;C:/Users/user/PycharmProjects/web-app/itproger/main/templates/main/layout.html&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "C:/Users/user/PycharmProjects/yahur_consult/consultant/main/static/main",
+    "settings.editor.selected.configurable": "settings.sync",
+    "two.files.diff.last.used.file": "C:/Users/user/PycharmProjects/web-app/itproger/main/templates/main/layout.html"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\user\PycharmProjects\yahur_consult\consultant\main\static\main" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\user\PycharmProjects\yahur_consult\consultant\main\templates" />
     </key>
   </component>
   <component name="SharedIndexes">
@@ -117,6 +70,19 @@
       <option name="presentableId" value="Default" />
       <updated>1762447284382</updated>
     </task>
+    <task id="LOCAL-00001" summary="25/11/2025">
+      <option name="closed" value="true" />
+      <created>1764092644999</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1764092644999</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="25/11/2025" />
+    <option name="LAST_COMMIT_MESSAGE" value="25/11/2025" />
   </component>
 </project>
