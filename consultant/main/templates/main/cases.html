@@ -17,7 +17,7 @@
 <body>
     <header>
         <div class="container">
-            <a href="index.html">
+            <a href="{% url 'index' %}">
                 <svg width="169" height="32" viewBox="0 0 169 32" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <path opacity="0.8" d="M13.3456 0.25L0 9.06366L0 9.08026L10.3197 15.892L13.3456 13.89V0.25Z" fill="#031313" fill-opacity="0.5"/>
                     <path opacity="0.8" d="M0 22.7286L13.3456 31.5338V17.8939L10.3197 15.892L0 22.7036L0 22.7286Z" fill="#031313" fill-opacity="0.5"/>
@@ -62,7 +62,9 @@
                 </a>
                 <a href="{% url 'services' %}" class="link_normal">Услуги</a>
             </nav>
-            <button class="btn_contact">Связаться</button>
+            <a href="{% url 'organization_form' %}">
+                <button class="btn_contact">Связаться</button>
+            </a>
         </div>
     </header>
     <main>
@@ -120,7 +122,7 @@
                                 <li>Повысить конкурентоспособность и надежность бизнеса.</li>
                             </ul>
                     </div>
-                    <img src="../img/auto.png" alt="">
+                    <img src="{% static 'main/img/auto.png' %}" alt="">
                 </div>
                 </div>
             </div>
@@ -137,7 +139,9 @@
                 </div>
                
                 <p>Профессиональный банковский консультант с 14 годами опыта. Помогаю управлять капиталом, выстраивать отношения с банками и находить финансовые решения, которые работают на результат.</p>
-                <button class="btn_contact">Связаться</button>
+                <a href="{% url 'organization_form' %}">
+                    <button class="btn_contact">Связаться</button>
+                </a>
                   <div class="pattern_consult_right"></div>
             </div>
         </section>
